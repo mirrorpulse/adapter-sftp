@@ -1,0 +1,13 @@
+{
+  "adapter.title": "SFTP",
+  "adapter.description": "Sincroniza archivos de un servidor SFTP verificado.",
+  "adapter.setup": "Conexión SFTP",
+  "adapter.instructions": "Introduce la URL de la carpeta SFTP y la huella SHA-256 de la clave de host que te facilitó el administrador del servidor.",
+  "field.endpoint": "URL de la carpeta SFTP",
+  "field.username": "Nombre de usuario",
+  "field.password": "Contraseña",
+  "field.trustedHostKeySha256": "Huella de la clave de host SSH (SHA256)",
+  "field.mutationPolicy": "Acceso al almacenamiento",
+  "mutation.optimistic": "Lectura y escritura (concurrencia optimista)",
+  "mutation.readOnly": "Solo lectura"
+}
