@@ -1,0 +1,13 @@
+{
+  "adapter.title": "SFTP",
+  "adapter.description": "同步已验证的 SFTP 服务器中的文件。",
+  "adapter.setup": "SFTP 连接",
+  "adapter.instructions": "输入 SFTP 文件夹网址及服务器管理员提供的主机密钥 SHA-256 指纹。",
+  "field.endpoint": "SFTP 文件夹网址",
+  "field.username": "用户名",
+  "field.password": "密码",
+  "field.trustedHostKeySha256": "SSH 主机密钥指纹（SHA256）",
+  "field.mutationPolicy": "存储访问",
+  "mutation.optimistic": "读取和写入（乐观并发）",
+  "mutation.readOnly": "只读"
+}

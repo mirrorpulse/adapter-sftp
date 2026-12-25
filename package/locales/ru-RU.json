@@ -1,0 +1,13 @@
+{
+  "adapter.title": "SFTP",
+  "adapter.description": "Синхронизируйте файлы с проверенного сервера SFTP.",
+  "adapter.setup": "Подключение SFTP",
+  "adapter.instructions": "Введите URL папки SFTP и отпечаток SHA-256 ключа хоста, полученный у администратора сервера.",
+  "field.endpoint": "URL папки SFTP",
+  "field.username": "Имя пользователя",
+  "field.password": "Пароль",
+  "field.trustedHostKeySha256": "Отпечаток ключа хоста SSH (SHA256)",
+  "field.mutationPolicy": "Доступ к хранилищу",
+  "mutation.optimistic": "Чтение и запись (оптимистический контроль)",
+  "mutation.readOnly": "Только чтение"
+}

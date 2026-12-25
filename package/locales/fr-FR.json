@@ -1,0 +1,13 @@
+{
+  "adapter.title": "SFTP",
+  "adapter.description": "Synchronisez les fichiers d’un serveur SFTP vérifié.",
+  "adapter.setup": "Connexion SFTP",
+  "adapter.instructions": "Saisissez l’URL du dossier SFTP et l’empreinte SHA-256 de la clé d’hôte fournie par l’administrateur du serveur.",
+  "field.endpoint": "URL du dossier SFTP",
+  "field.username": "Nom d’utilisateur",
+  "field.password": "Mot de passe",
+  "field.trustedHostKeySha256": "Empreinte de la clé d’hôte SSH (SHA256)",
+  "field.mutationPolicy": "Accès au stockage",
+  "mutation.optimistic": "Lecture et écriture (concurrence optimiste)",
+  "mutation.readOnly": "Lecture seule"
+}
