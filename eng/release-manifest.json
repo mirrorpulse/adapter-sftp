@@ -33,12 +33,37 @@
     "rangeRead": true
   },
   "locales": [
-    "en-US"
+    "en-US",
+    "zh-CN",
+    "ar-SA",
+    "fr-FR",
+    "ru-RU",
+    "es-ES"
   ],
   "localeMetadata": {
     "en-US": {
       "displayName": "SFTP",
       "resourcePath": "locales/en-US.json"
+    },
+    "zh-CN": {
+      "displayName": "SFTP",
+      "resourcePath": "locales/zh-CN.json"
+    },
+    "ar-SA": {
+      "displayName": "SFTP",
+      "resourcePath": "locales/ar-SA.json"
+    },
+    "fr-FR": {
+      "displayName": "SFTP",
+      "resourcePath": "locales/fr-FR.json"
+    },
+    "ru-RU": {
+      "displayName": "SFTP",
+      "resourcePath": "locales/ru-RU.json"
+    },
+    "es-ES": {
+      "displayName": "SFTP",
+      "resourcePath": "locales/es-ES.json"
     }
   },
   "minimumMirrorPulseVersion": "1.0.0",

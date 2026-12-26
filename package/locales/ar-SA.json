@@ -1,0 +1,13 @@
+{
+  "adapter.title": "SFTP",
+  "adapter.description": "زامن الملفات من خادم SFTP تم التحقق منه.",
+  "adapter.setup": "اتصال SFTP",
+  "adapter.instructions": "أدخل عنوان مجلد SFTP وبصمة SHA-256 لمفتاح مضيف الخادم التي حصلت عليها من المسؤول.",
+  "field.endpoint": "عنوان مجلد SFTP",
+  "field.username": "اسم المستخدم",
+  "field.password": "كلمة المرور",
+  "field.trustedHostKeySha256": "بصمة مفتاح مضيف SSH ‏(SHA256)",
+  "field.mutationPolicy": "الوصول إلى التخزين",
+  "mutation.optimistic": "قراءة وكتابة (بتزامن تفاؤلي)",
+  "mutation.readOnly": "للقراءة فقط"
+}
