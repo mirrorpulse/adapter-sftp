@@ -1,8 +1,25 @@
 # MirrorPulse SFTP Adapter
 
+Optional [signed package](https://github.com/mirrorpulse/adapter-sftp/releases). Supports [MirrorPulse](https://github.com/mirrorpulse/MirrorPulse/blob/develop/README.md) on supported Windows 11 releases from 24H2, x64 and ARM64. Confirm the SSH host fingerprint independently before connecting or accepting a changed key.
+
+## Contribute a change
+
+Use PowerShell 7, Git and the exact .NET SDK in `global.json` and Python with venv and pip. Allow network access for the pinned SDK and dependencies. Open pull requests against `develop` with test results and synthetic reproduction steps.
+
+```powershell
+git clone -b develop https://github.com/mirrorpulse/adapter-sftp.git C:\sftp
+Set-Location C:\sftp
+pwsh ./eng/setup-test-environment.ps1
+pwsh ./eng/verify.ps1
+```
+
+[Release policy](docs/repository-policy.md) · [Support](https://github.com/mirrorpulse/adapter-sftp/issues) · [Private reports](https://github.com/mirrorpulse/MirrorPulse/security/advisories/new) · [License](LICENSE)
+
+## Deployment
+
 This optional Adapter connects MirrorPulse to SFTP servers. Install the signed
 `.mpadapter` from this repository's releases in Adapter management or with
-`MirrorPulse adapter install PATH`. The Worker uses the published Adapter SDK
+`mp adapter install --package .\storage.mpadapter`. The Worker uses the published Adapter SDK
 1.0.0 and SSH.NET 2026.0.0. A deployment declares one root. Install the package
 once and create a separate deployment for each server or folder.
 
